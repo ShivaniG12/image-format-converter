@@ -1,16 +1,23 @@
-# React + Vite
+# Image Format Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Python tool to convert images from one format to another.
+Example: JPG to PNG, PNG to JPG, JPG to WEBP
 
-Currently, two official plugins are available:
+## Tools Used
+- Python
+- Pillow (PIL)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Files
+- converter.py - Main code to convert images
+- photo.jpg - Sample image for testing
 
-## React Compiler
+## How to Use
+1. Put your photo in same folder as converter.py
+2. Run converter.py
+3. Enter image name (ex: photo.jpg)
+4. Enter format you want (png / jpg / webp)
+5. New converted image will be created
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Example
+Input: photo.jpg
+Output: photo.png
